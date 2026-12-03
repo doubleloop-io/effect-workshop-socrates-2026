@@ -27,7 +27,7 @@ applications that are more robust, testable, and maintainable.
 
 ## Getting Started
 
-Install [Node.js](https://nodejs.org/en/download) >= 24 and the [pnpm](https://pnpm.io/11.x/installation) v11 package
+Install [Node.js](https://nodejs.org/en/download) >= 26 and the [pnpm](https://pnpm.io/11.x/installation) v11 package
 manager.
 
 Install dependencies:
